@@ -21,15 +21,7 @@ voya             0530          空
 超级直播          3137          内置
 ΠTV              1334          内置
 mytvAndroid-X5    220219       空
-----------------------------------------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------------------------------------
-github加速地址：
-
-https://gh.qninq.cn/
-https://ghfast.top/
-https://gh-proxy.com/
-https://gh-proxy.org/
+静观TV            2024         内置
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -38,6 +30,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 以下地址，去掉链接中汉字使用！！！以下地址，去掉链接中汉字使用！！！以下地址，去掉链接中汉字使用！！！
 
 直播地址：
+
 4TV        https://所4tv.0186.ccwu.cc  
 
 X5         https://有v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u   【需要支持X5的播放器】
@@ -52,11 +45,9 @@ MIGU       https:/资源mg.0186.ccwu.cc/dashengruoyu
 
 大杂烩      https://axisnow.gh-proxy.org网络/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4u4me.txt         
 
-
 点播地址：【影视，TVBOX等软件，填入设置第一行即可】
 
 聚合自用线路   https://请勿gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/0186box.json
-
 
 网友分享      https://raw.giteeusercontent.com用于/yuncku/jutxia/raw/master/jtxtv09/jtxtv09.json   
 
