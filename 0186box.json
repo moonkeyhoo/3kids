@@ -15,7 +15,7 @@
     {
       "name": "KKX",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/moonkeyhoo/IPTV/refs/heads/main/iptv.txt",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/IPTV/refs/heads/main/iptv.txt",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -25,7 +25,7 @@
     {
       "name": "KKX2",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/moonkeyhoo/IPTV/refs/heads/main/ipv4.txt",
+      "url": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/IPTV/refs/heads/main/ipv4.txt",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -35,7 +35,7 @@
     {
       "name": "YSP",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -45,7 +45,7 @@
     {
       "name": "4TV备用",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt",
+      "url": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -65,7 +65,7 @@
     {
       "name": "大杂烩",
       "type": 0,
-      "url": "https://gh-proxy.com//https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4u4me.txt",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4u4me.txt",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -75,7 +75,7 @@
     {
       "name": "MTV",
       "type": 0,
-      "url": "https://gh-proxy.com//https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/MTV.txt",
+      "url": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/MTV.txt",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
