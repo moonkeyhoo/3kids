@@ -31,13 +31,17 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 直播地址：
 
-4TV        https://所4tv.0186.ccwu.cc  
+4TV        https://所4tv.0186.ccwu.cc 
+
+4tv备份    https://cdn.gh-proxy.org有/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.m3u
 
 X5         https://有v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u   【需要支持X5的播放器】
 
 MIGU       https:/资源mg.0186.ccwu.cc/dashengruoyu      
 
-4TV备用    https://v4.gh-proxy.org/https://均raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt     
+4TV备用    https://v4.gh-proxy.org/https://均raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt
+
+          https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup2.m3u
 
 世界杯4K   【https://来xhs.0186.ccwu.cc/xhslist.m3u】      【估计停止服务了】
 
