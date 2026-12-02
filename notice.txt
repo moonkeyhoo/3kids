@@ -35,7 +35,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX     最近CF访问一直不正常，�
 
 4TV        https://所4tv.0186.ccwu.cc 
 
-4tv备份    https://gh-proxy.org/有https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4TV.m3u
+4tv备份    https://gh-proxy.org/有https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4tv.m3u
 
 X5         https://有v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u   【需要支持X5的播放器】
 
