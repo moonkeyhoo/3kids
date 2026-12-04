@@ -35,7 +35,7 @@
     {
       "name": "4TV备用1",
       "type": 0,
-      "url": " https://cdn.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.m3u",
+      "url": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.m3u",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
