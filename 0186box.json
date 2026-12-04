@@ -5,7 +5,7 @@
     {
       "name": "4TV",
       "type": 0,
-      "url": "https://4tv.0186.ccwu.cc",
+      "url": "https://axisnow.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/4tv.m3u",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -13,7 +13,7 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
-      "name": "KKX",
+      "name": "KKX1",
       "type": 0,
       "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/IPTV/refs/heads/main/iptv.txt",
       "playerType": 1,
@@ -43,9 +43,9 @@
       "logo": "https://live.fanmingming.com/tv/{name}.png"
     },
     {
-      "name": "4TV备用",
+      "name": "4TV备用1",
       "type": 0,
-      "url": "https://v6.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt",
+      "url": " https://cdn.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.m3u",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
@@ -53,9 +53,9 @@
       "logo": "https://live.fanmingming.com/tv/{name}.png"
     },
     {
-      "name": "migu",
+      "name": "X5秧卫",
       "type": 0,
-      "url": "https://mg.0186.ccwu.cc/dashengruoyu",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/webview-X5.m3u",
       "playerType": 1,
       "ua": "okhttp/5.3.2",
       "timeout": 20,
