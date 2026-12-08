@@ -41,8 +41,6 @@ X5         的https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyh
 
 MIGU       https:/资mg.0186.ccwu.cc/dashengruoyu    
 
-MIGU备用    http://117.66.250.157:5003源
-
 4TV备用1    均https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.txt
 
 4TV备用2    采https://v4.gh-proxy.org/https://raw.githubusercontent.com/moonkeyhoo/3kids/refs/heads/main/backup.m3u
